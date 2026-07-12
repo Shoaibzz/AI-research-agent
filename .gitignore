@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+reasearch_agent/
+research_env/
+reports/
+history/
+.vscode/
+.idea/
